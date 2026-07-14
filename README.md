@@ -51,6 +51,7 @@ A curated list of innovative **Agent Skills**, **MCP servers**, and **Agent tool
 - [Upsonic/upsonic](https://github.com/Upsonic/Upsonic) — ⭐ 8k Autonomous AI agents framework with multi-agent collaboration, MCP integration, and reliability layers.
 - [Pythagora-io/gpt-pilot](https://github.com/Pythagora-io/gpt-pilot) — ⭐ 32k AI developer companion that plans, codes, debugs, and tests — a complete agent loop for software projects.
 - [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) — ⭐ 27k Lightweight agent loop with tool calling, handoffs, guardrails, and tracing.
+- [Open Agent Relay](https://github.com/ShakespeareLabs/open-agent-relay) — Local-first CLI that relays bounded Claude Code, Codex, or automation capabilities to teammates and agents over a trusted LAN.
 
 ### Loop Engineering
 
