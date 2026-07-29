@@ -368,6 +368,7 @@ Agents: CodeRabbit/Codeball → Human → CI Runner → CD Deployer.
 - [Snyk](https://github.com/snyk/cli) — ⭐ 6k Dependency + code vulnerability scanning
 - [GitGuardian](https://github.com/GitGuardian/ggshield) — ⭐ 2k Hardcoded secrets detection (pre-commit + CI)
 - [Bearer](https://github.com/Bearer/bearer) — ⭐ 2k Static analysis for security & privacy (OWASP Top 10)
+- [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory and Kubernetes, with proof of exploitation.
 - [Corgea AI](https://corgea.com) — Proprietary. AI-powered vulnerability remediation + fix PR
 
 #### Refactoring
