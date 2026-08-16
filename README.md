@@ -17,6 +17,7 @@ A curated list of innovative **Agent Skills**, **MCP servers**, and **Agent tool
 
 - [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) — ⭐ 26k Pythonic framework to build MCP servers fast. Type-safe, with async support and built-in validation.
 - [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — ⭐ 44k Chrome DevTools integration. Debug, inspect, profile from your agent.
+- [vostride/agent-qa](https://github.com/vostride/agent-qa) — ⭐ 849 Application QA MCP server and portable agent skills for natural-language web and mobile regression tests with persistent test memory.
 - [firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) — ⭐ 7k Web scraping & search optimized for AI agents. JS rendering, anti-bot bypass.
 - [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) — ⭐ 10k Ultra-fast code intelligence with knowledge graph. Cross-session codebase memory for agents.
 - [lastmile-ai/mcp-agent](https://github.com/lastmile-ai/mcp-agent) — ⭐ 8k Build agents using MCP with workflow patterns (read-ask-analyze, loop, sequential).
