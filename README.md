@@ -12,6 +12,7 @@ A curated list of innovative **Agent Skills**, **MCP servers**, and **Agent tool
 - [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) — Official Cloudflare MCP. Workers, KV, R2, D1, Durable Objects management.
 - [stripe/mcp-server-stripe](https://github.com/stripe/mcp-server-stripe) — Official Stripe integration for AI agents. Payments, customers, subscriptions.
 - [figma/mcp-server-figma](https://github.com/figma/mcp-server-figma) — Official Figma MCP. Read Figma files, frames, components from AI agents.
+- [robertkeus/altworthy-mcp](https://github.com/robertkeus/altworthy-mcp) — Find alternatives to Big Tech apps and compare ownership, pricing and licenses using dated sources. Free lookups without an API key.
 
 ### Community Standouts
 
